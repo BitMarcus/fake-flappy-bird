@@ -18,7 +18,7 @@ Perfect for iPad / iPhone — open in Safari and **Add to Home Screen** for a fu
 ## Controls
 
 - **Tap** anywhere on the screen to flap
-- **Space** or **↑** on keyboard
+- **Space** or **↑** key on keyboard
 
 ## Features
 
